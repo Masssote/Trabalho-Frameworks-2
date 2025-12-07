@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: demo
+  datasource:
+    url: jdbc:postgresql://framefinal2-vendas-frame2.c.aivencloud.com:18671/defaultdb?sslmode=require
+    username: avnadmin
+    password: AVNS_QJxxDMYQuC9SKTqvtF_
+
+  jpa:
+    hibernate:
+      ddl-auto: update
